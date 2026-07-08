@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>TERRA ELMNT — Email Program Audit & Rebuilt Flow</title>
+<style>
+  :root{--bg:#0b0b0d;--panel:#141418;--ink:#f4f2ec;--mut:#a7a29a;--line:#26262c;--gold:#c8a44d;--good:#4ea173;--warn:#c77}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:820px;margin:0 auto;padding:48px 22px 80px}
+  header{border-bottom:1px solid var(--line);padding-bottom:26px;margin-bottom:34px}
+  .kicker{letter-spacing:.32em;text-transform:uppercase;font-size:12px;color:var(--gold);margin:0 0 10px}
+  h1{font-size:30px;line-height:1.2;margin:0 0 12px;font-weight:700}
+  h2{font-size:21px;margin:44px 0 14px;font-weight:700}
+  h3{font-size:16px;margin:26px 0 6px;color:var(--gold);letter-spacing:.02em}
+  p{margin:0 0 14px;color:var(--ink)}
+  .sub{color:var(--mut);font-size:14px}
+  .lead{font-size:18px}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px 24px;margin:18px 0}
+  .stat{display:flex;gap:26px;flex-wrap:wrap;margin:8px 0 4px}
+  .stat div{flex:1;min-width:150px}
+  .stat .n{font-size:30px;font-weight:700;color:var(--ink)}
+  .stat .n.good{color:var(--good)} .stat .n.warn{color:var(--warn)}
+  .stat .l{font-size:13px;color:var(--mut)}
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+  .scroll{overflow-x:auto}
+  th,td{text-align:right;padding:9px 10px;border-bottom:1px solid var(--line)}
+  th:first-child,td:first-child{text-align:left}
+  th{color:var(--mut);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+  .email{border-left:2px solid var(--gold);padding:2px 0 2px 20px;margin:22px 0}
+  .meta{font-size:13px;color:var(--mut);margin:2px 0 10px}
+  .subj{background:#1c1c22;border:1px solid var(--line);border-radius:7px;padding:8px 12px;margin:6px 0;font-size:15px}
+  .subj b{color:var(--gold);font-weight:600}
+  .body-copy{background:#101014;border:1px solid var(--line);border-radius:9px;padding:16px 18px;font-size:15px}
+  .body-copy ul{margin:8px 0 8px 2px;padding-left:18px}
+  .body-copy li{margin:5px 0}
+  .cta{display:inline-block;background:var(--gold);color:#111;font-weight:700;padding:9px 16px;border-radius:7px;margin-top:6px;font-size:14px}
+  footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);color:var(--mut);font-size:13px}
+  em{color:var(--gold);font-style:normal}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="kicker">Email Program Audit</p>
+    <h1>TERRA ELMNT — Where the email revenue is hiding, and the flow I'd build first</h1>
+    <p class="sub">Prepared by Chris Perry · Based on a live pull of your Klaviyo account · July 2026</p>
+  </header>
+
+  <p class="lead">The short version: <em>your emails are getting opened at rates most brands never touch. The revenue leak isn't attention — it's what happens after the open.</em></p>
+
+  <h2>1. The one number that matters</h2>
+  <p>Across your recent broadcasts to engaged subscribers, opens run <strong>43–58%</strong>. That's well above the 30–40% considered healthy in supplements DTC. But click rates sit near <strong>1%</strong> — so the vast majority of people who open never take the next step.</p>
+  <div class="panel">
+    <div class="stat">
+      <div><div class="n good">43–58%</div><div class="l">Open rate, engaged broadcasts (1,100–1,330 recipients)</div></div>
+      <div><div class="n warn">~1%</div><div class="l">Click rate on those same sends</div></div>
+      <div><div class="n">~16%</div><div class="l">Share of store revenue from email (healthy is 25–35%)</div></div>
+    </div>
+    <p class="sub" style="margin-top:10px">Translation: deliverability and subject lines are already winning. The opportunity is entirely in the body copy, the offer, and the automated flows — the most controllable, highest-ROI part of the program.</p>
+  </div>
+
+  <h3>Recent broadcasts (verbatim from your account)</h3>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Campaign</th><th>Open</th><th>Recipients</th><th>Click</th><th>Revenue</th></tr></thead>
+    <tbody>
+      <tr><td>Engaged 60-day — "SELL"</td><td>57.8%</td><td>1,327</td><td>1.0%</td><td>$352</td></tr>
+      <tr><td>Engaged 30-day — "Content + Sell"</td><td>48.7%</td><td>1,143</td><td>1.1%</td><td>$1,223</td></tr>
+      <tr><td>Broadcast 8 (M)</td><td>45.3%</td><td>1,245</td><td>0.8%</td><td>$1,549</td></tr>
+      <tr><td>Broadcast 9 (F)</td><td>44.7%</td><td>1,270</td><td>1.0%</td><td>$1,126</td></tr>
+      <tr><td>Broadcast 7 (M)</td><td>43.5%</td><td>1,190</td><td>0.6%</td><td>$1,655</td></tr>
+      <tr><td>Broadcast 6 (F)</td><td>42.4%</td><td>1,110</td><td>1.0%</td><td>$856</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>2. Where I'd start: the first-time-buyer post-purchase flow</h2>
+  <p>Of everything in the account, this is the highest-leverage rebuild — and the fastest to prove out:</p>
+  <div class="panel">
+    <ul style="margin:0;padding-left:18px">
+      <li>It reaches <strong>100% of new customers</strong> at the one moment they're most engaged — right after they bought.</li>
+      <li>It's currently near-dormant and mis-targeted, so almost none of that revenue is being captured today.</li>
+      <li>It's the natural engine for the two things that compound: <strong>Subscribe &amp; Save</strong> and <strong>the second product</strong>. With more than half your revenue already coming from returning customers, this is where LTV is won.</li>
+    </ul>
+  </div>
+
+  <h2>3. The rebuilt flow, written out</h2>
+  <p class="sub"><strong>Flow:</strong> First-Time Buyer Post-Purchase Spine &nbsp;·&nbsp; <strong>Trigger:</strong> Placed Order &nbsp;·&nbsp; <strong>Audience:</strong> first-time buyers only, refunds excluded &nbsp;·&nbsp; <strong>Exit:</strong> any new purchase</p>
+
+  <div class="email">
+    <h3>Email 1 — "Own your first dose"</h3>
+    <p class="meta">Sends 2 hours after the order is fulfilled</p>
+    <div class="subj"><b>Subject A:</b> Read this before your first dose</div>
+    <div class="subj"><b>Subject B:</b> How to actually feel ELMNT working</div>
+    <div class="subj"><b>Subject C:</b> Before you take capsule #1…</div>
+    <div class="body-copy">
+      <p>Here's how to get the most out of what you just ordered:</p>
+      <ul>
+        <li><strong>Lock in the ritual.</strong> Put the bottle where you already have a daily habit — next to the toothbrush, coffee maker, or gym bag. If you have to hunt for it, you won't take it. If you see it, you will.</li>
+        <li><strong>Be ruthless about consistency.</strong> Our formulas use concentrated, standardized extracts at real doses. You don't feel them in one heroic day — you feel them when the wins stack for 2, 3, 4 weeks straight.</li>
+        <li><strong>Give your body the basics.</strong> Hydrate. Sleep. Protein. Our products multiply your fundamentals, they don't replace them.</li>
+        <li><strong>Know what "working" looks like.</strong> Before your first dose, write down in one sentence what you want: "more steady energy," "better drive in the gym," "smoother skin and less bloat." Then watch the small changes over the next few weeks. That's the upgrade.</li>
+      </ul>
+      <p>Every batch is tested by ISO-accredited third-party labs and formulated in GMP-certified US facilities. No shortcuts on purity or potency — so you never have to compromise on results.</p>
+      <p>Welcome to the side that doesn't settle.<br>— The ELMNT Team</p>
+    </div>
+  </div>
+
+  <div class="email">
+    <h3>Email 2 — "Don't let weak supplements waste your month"</h3>
+    <p class="meta">Sends 3 days after fulfillment</p>
+    <div class="subj"><b>Subject:</b> Don't let a weak routine waste a good bottle</div>
+    <div class="body-copy">
+      <p>It's not that supplements don't work. It's that <strong>weak supplements and weak routines</strong> don't work.</p>
+      <p>You've already fixed the first part. ELMNT is third-party tested for purity and potency, built with result-backed ingredients at real, standardized doses, and made in GMP-certified US facilities.</p>
+      <p>So let's fix the second part: <strong>your stack.</strong> The customers who get the biggest results rarely stop at one product — they pair it. Lock in <strong>Subscribe &amp; Save</strong> so you never run out right when it starts working, get member pricing that beats the marketplaces, and stay consistent long enough to actually see the payoff.</p>
+      <a class="cta" href="#">Build my stack →</a>
+    </div>
+  </div>
+
+  <div class="email">
+    <h3>Email 3 — "Proof, then a decision"</h3>
+    <p class="meta">Sends 6 days after fulfillment</p>
+    <div class="subj"><b>Subject:</b> What "not settling" actually looks like</div>
+    <div class="body-copy">
+      <p>You've probably seen a lifetime of supplement promises. So instead of more hype, here's what actually happens when people stop settling:</p>
+      <ul>
+        <li>A dad in his 40s on our T-Booster + Maca combo: <em>"Same workouts. Same job. Different engine. I'm up before the alarm again."</em></li>
+        <li>A customer who stacked GLP-1 Berberine with better food choices: <em>"The scale finally started moving and staying down. No jitters, no crash."</em></li>
+        <li>A mom on Collagen + Glutathione: <em>"People keep asking what I changed with my skin. I just stopped buying the cheap stuff."</em></li>
+      </ul>
+      <p>None of these people are influencers. They made one decision: stop accepting under-dosed, mystery-source formulas and start demanding proof.</p>
+      <p>This week, for first-time customers: upgrade any product to <strong>Subscribe &amp; Save</strong> and lock in member pricing, and add a companion from the Founders' Stack for an extra discount at checkout. Not a coupon circus — a reward for following through.</p>
+      <a class="cta" href="#">Lock in Subscribe &amp; Save + build your stack →</a>
+      <p style="margin-top:12px">If you're serious about not settling, this is where you prove it to yourself.<br>— The ELMNT Team</p>
+    </div>
+  </div>
+
+  <footer>
+    Prepared by Chris Perry. Figures pulled directly from the TERRA ELMNT Klaviyo account. This page is unlisted (not indexed by search engines) and intended only for the ELMNT team.
+  </footer>
+</div>
+</body>
+</html>
